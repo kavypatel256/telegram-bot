@@ -1,0 +1,8 @@
+# Required Python packages for Telegram Bot
+
+python-telegram-bot==20.7
+yfinance==0.2.36
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.3.2
+python-dotenv==1.0.0
